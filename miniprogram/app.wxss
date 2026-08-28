@@ -1,0 +1,19 @@
+page { background: #f6f8f7; color: #17221f; font-family: -apple-system, BlinkMacSystemFont, "Noto Sans SC", sans-serif; }
+.page { padding: 34rpx 30rpx 50rpx; }
+.eyebrow { color: #128962; font-size: 20rpx; font-weight: 700; letter-spacing: 4rpx; }
+h1 { margin: 14rpx 0; font-size: 48rpx; line-height: 1.25; }
+h2 { margin: 0; font-size: 34rpx; }
+.muted { color: #7b8982; font-size: 24rpx; line-height: 1.7; }
+.card { margin-top: 22rpx; padding: 28rpx; border: 1rpx solid #e4ece8; border-radius: 20rpx; background: #fff; box-shadow: 0 8rpx 24rpx rgba(23,55,42,.04); }
+.label { display: block; margin: 24rpx 0 10rpx; color: #596a62; font-size: 24rpx; font-weight: 600; }
+.money { color: #108c63; font-size: 48rpx; font-weight: 700; }
+input { width: 100%; padding: 18rpx 0; border-bottom: 2rpx solid #cdebdc; color: #17221f; font-size: 42rpx; font-weight: 700; }
+.row { display: flex; justify-content: space-between; align-items: center; gap: 20rpx; }
+.bar { height: 14rpx; margin: 12rpx 0 22rpx; border-radius: 10rpx; background: #e8efeb; overflow: hidden; }
+.bar i { display: block; height: 100%; background: #53b889; }
+.bar.risk i { background: #e6a85c; }
+.btn { margin-top: 22rpx; border-radius: 10rpx; color: #fff; background: #108c63; font-size: 27rpx; }
+.pill { display: inline-block; margin: 10rpx 8rpx 0 0; padding: 10rpx 16rpx; border-radius: 8rpx; color: #10865f; background: #edf9f3; font-size: 22rpx; }
+.stock { display: flex; align-items: center; gap: 18rpx; padding: 22rpx 0; border-bottom: 1rpx solid #edf1ef; }.stock:last-child { border-bottom: 0; }
+.logo { width: 66rpx; height: 66rpx; display: grid; place-items: center; border-radius: 14rpx; color: #fff; background: #4b83c4; font-size: 20rpx; font-weight: 700; }.logo.red { background: #df665b; }.logo.orange { background: #e39a44; }.logo.purple { background: #8068bb; }
+.stock-info { flex: 1; }.stock-info text { display: block; }.stock-info .sub { margin-top: 7rpx; color: #8b9892; font-size: 20rpx; }.yield { color: #10976a; font-size: 29rpx; font-weight: 700; }.score { color: #53675d; font-size: 23rpx; }.small { color: #8b9892; font-size: 20rpx; }

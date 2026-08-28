@@ -1,0 +1,9 @@
+<view class="page">
+  <text class="eyebrow">PERSONAL WEALTH PLAN</text>
+  <view class="row"><view><text class="title">看清你的资产全貌</text><text class="muted">总资产与风险结构一目了然</text></view><text class="money">¥{{totalAssets}}</text></view>
+  <view class="card">
+    <text class="label">稳健投资</text><view class="row"><text class="money small-money">¥{{stableAmount}}</text><text>{{stableRatio}}%</text></view><view class="bar"><i style="width: {{stableRatio}}%;"></i></view>
+    <text class="label">风险投资</text><view class="row"><text class="money small-money">¥{{riskAmount}}</text><text>{{riskRatio}}%</text></view><view class="bar risk"><i style="width: {{riskRatio}}%;"></i></view>
+  </view>
+  <view class="card"><text class="label">配置建议</text><text class="muted">稳健投资可用于现金、固收和大盘指数；风险投资可用于高股息股票与成长资产。</text></view>
+</view>

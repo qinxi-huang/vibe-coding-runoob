@@ -1,0 +1,1 @@
+.title { display: block; margin: 14rpx 0; font-size: 42rpx; font-weight: 700; }.stock-name { display: block; font-size: 30rpx; font-weight: 700; }.metric-row { margin: 28rpx 0 18rpx; }.card > .small { display: block; margin-top: 9rpx; }

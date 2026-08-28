@@ -1,0 +1,30 @@
+{
+  "pages": [
+    "pages/overview/overview",
+    "pages/allocation/allocation",
+    "pages/index-funds/index-funds",
+    "pages/calculator/calculator",
+    "pages/dividend/dividend"
+  ],
+  "window": {
+    "navigationBarTitleText": "股息指南",
+    "navigationBarBackgroundColor": "#ffffff",
+    "navigationBarTextStyle": "black",
+    "backgroundColor": "#f6f8f7"
+  },
+  "tabBar": {
+    "color": "#829089",
+    "selectedColor": "#108c63",
+    "backgroundColor": "#ffffff",
+    "borderStyle": "white",
+    "list": [
+      { "pagePath": "pages/overview/overview", "text": "总览" },
+      { "pagePath": "pages/allocation/allocation", "text": "分配" },
+      { "pagePath": "pages/index-funds/index-funds", "text": "指数" },
+      { "pagePath": "pages/calculator/calculator", "text": "计算" },
+      { "pagePath": "pages/dividend/dividend", "text": "股息" }
+    ]
+  },
+  "style": "v2",
+  "sitemapLocation": "sitemap.json"
+}

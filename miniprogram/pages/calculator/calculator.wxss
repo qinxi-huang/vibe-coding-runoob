@@ -1,0 +1,1 @@
+.title { display: block; margin: 14rpx 0; font-size: 42rpx; font-weight: 700; }.metric-row { margin: 28rpx 0; }.history { padding: 13rpx 0; border-bottom: 1rpx solid #edf1ef; }

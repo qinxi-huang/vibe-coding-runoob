@@ -1,0 +1,1 @@
+.title { display: block; margin: 14rpx 0; font-size: 42rpx; font-weight: 700; }.stock-name { display: block; font-size: 30rpx; font-weight: 700; }.metric-row { margin-top: 28rpx; }.yield { color: #10976a; font-size: 32rpx; font-weight: 700; }.score { color: #53675d; font-size: 23rpx; }

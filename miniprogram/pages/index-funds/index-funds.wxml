@@ -1,0 +1,8 @@
+<view class="page">
+  <text class="eyebrow">STEADY INDEX PICKS</text><text class="title">稳健大盘指数</text><text class="muted">固定日期定投，回撤加仓，上涨分批止盈。</text>
+  <view class="card" wx:for="{{funds}}" wx:key="code">
+    <view class="row"><view><text class="stock-name">{{item.name}}</text><text class="small">{{item.code}} · {{item.type}}</text></view><text class="pill">稳定 {{item.stability}} 分</text></view>
+    <view class="row metric-row"><view><text class="small">建议分配</text><text class="money">¥{{item.allocation}}</text></view><view><text class="small">每次定投</text><text class="money">¥{{item.installment}}</text></view></view>
+    <text class="small">买入：{{item.buyRule}}，{{item.buyHint}}</text><text class="small">卖出：{{item.sellRule}}，{{item.sellHint}}</text>
+  </view>
+</view>

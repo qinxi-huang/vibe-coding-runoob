@@ -1,0 +1,8 @@
+<view class="page">
+  <text class="eyebrow">DIVIDEND PICKS</text><text class="title">高股息推荐</text><text class="muted">股息率 = 每股年度现金分红 ÷ 当前股价 × 100%</text>
+  <view class="status">{{quoteStatus}}</view>
+  <view class="card" wx:for="{{stocks}}" wx:key="code">
+    <view class="row"><view><text class="stock-name">{{item.name}}</text><text class="small">{{item.code}} · {{item.sector}}</text></view><text class="yield">{{item.yield}}%</text></view>
+    <view class="row metric-row"><text class="score">综合评分 {{item.score}}/100</text><text class="small">当前 ¥{{item.price}} {{item.change >= 0 ? '↑' : '↓'}}{{item.change}}%</text><text class="small">攒股买价 ¥{{item.buyPrice}}</text><text class="money">¥{{item.allocation}}</text></view>
+  </view>
+</view>

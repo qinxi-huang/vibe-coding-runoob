@@ -1,0 +1,4 @@
+<view class="page">
+  <text class="eyebrow">RISK BALANCE</text><text class="title">建立资产配置</text><text class="muted">将资产分为稳健投资与风险投资。</text>
+  <view class="card"><text class="label">总资产</text><input type="digit" value="{{totalAssets}}" bindinput="onAssetsInput" /><text class="label">稳健投资 {{stableRatio}}%</text><slider value="{{stableRatio}}" min="0" max="100" step="5" activeColor="#108c63" bindchange="onRatioChange"/><text class="muted">风险投资 {{riskRatio}}% · ¥{{riskAmount}}</text><button class="btn" bindtap="reset">恢复 60% / 40% 平衡配置</button></view>
+</view>
